@@ -1,0 +1,17 @@
+{
+  "name": "SK Turun!",
+  "short_name": "SK Turun!",
+  "description": "Latihan SKD CPNS: turun tangan dulu, SK menyusul.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "lang": "id",
+  "background_color": "#123F35",
+  "theme_color": "#123F35",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
