@@ -1,6 +1,6 @@
 // Simpan berkas aplikasi supaya bisa dibuka tanpa internet.
-const VERSI = 'skturun-v1';
-const INTI = ['./', 'index.html', 'styles.css', 'config.js', 'bank.js', 'art.js', 'logic.js', 'app.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png', 'icons/apple-touch-icon.png', 'fonts/archivo-latin-500-normal.woff2', 'fonts/archivo-latin-600-normal.woff2', 'fonts/archivo-latin-700-normal.woff2', 'fonts/archivo-latin-900-normal.woff2', 'fonts/courier-prime-latin-400-normal.woff2', 'fonts/courier-prime-latin-700-normal.woff2'];
+const VERSI = 'skturun-v2';
+const INTI = ['./', 'index.html', 'styles.css', 'config.js', 'bank.js', 'art.js', 'logic.js', 'app.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'maskable-512.png', 'apple-touch-icon.png', 'archivo-latin-500-normal.woff2', 'archivo-latin-600-normal.woff2', 'archivo-latin-700-normal.woff2', 'archivo-latin-900-normal.woff2', 'courier-prime-latin-400-normal.woff2', 'courier-prime-latin-700-normal.woff2'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(VERSI).then(c => c.addAll(INTI)).then(() => self.skipWaiting()));
 });

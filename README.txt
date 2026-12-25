@@ -3,8 +3,8 @@ SK Turun! - latihan SKD CPNS
 
 A. PASANG APLIKASINYA (GitHub Pages)
 1. Buat repository baru yang Public di GitHub, misalnya "skturun".
-2. Add file > Upload files: ekstrak ZIP, lalu seret SEMUA isinya, termasuk
-   folder "icons" dan "fonts". Commit changes.
+2. Ekstrak ZIP. Di GitHub: Add file > Upload files > choose your files,
+   pilih SEMUA file sekaligus (tidak ada folder), lalu Commit changes.
 3. Settings > Pages > Source: Deploy from a branch > main / (root) > Save.
 4. Tunggu beberapa menit, buka https://NAMA-AKUN.github.io/skturun/ di Chrome HP.
 5. Menu titik tiga > "Tambahkan ke layar utama" / "Instal aplikasi".
